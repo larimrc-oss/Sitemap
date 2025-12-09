@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Página Inicial -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/</loc>
+    <lastmod>2025-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  
+  <!-- Páginas Institucionais -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/sobre</loc>
+    <lastmod>2025-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://sotaquecaipira.com.br/contato</loc>
+    <lastmod>2025-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://sotaquecaipira.com.br/cantinho-da-roca</loc>
+    <lastmod>2025-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Categorias -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/categoria/vida-na-roca</loc>
+    <lastmod>2025-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://sotaquecaipira.com.br/categoria/animais</loc>
+    <lastmod>2025-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://sotaquecaipira.com.br/categoria/horta</loc>
+    <lastmod>2025-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://sotaquecaipira.com.br/categoria/casa-sitio</loc>
+    <lastmod>2025-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://sotaquecaipira.com.br/categoria/receitas</loc>
+    <lastmod>2025-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://sotaquecaipira.com.br/categoria/economia</loc>
+    <lastmod>2025-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  
+  <url>
+    <loc>https://sotaquecaipira.com.br/categoria/todos</loc>
+    <lastmod>2025-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 🧄 Pão de Alho Cremoso de Airfryer (Pronto em 10 minutos) -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/artigo/pao-de-alho-cremoso-de-airfryer-pronto-em-10-minutos</loc>
+    <lastmod>2025-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- 🌱 Como começar uma horta do zero em qualquer terreno -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/artigo/como-comecar-uma-horta-do-zero-em-qualquer-terreno</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Pequenos Negócios Rurais Lucrativos -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/artigo/pequenos-negocios-rurais-lucrativos</loc>
+    <lastmod>2025-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Como Economizar Vivendo no Campo -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/artigo/como-economizar-vivendo-no-campo</loc>
+    <lastmod>2025-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Receita de Pão Caseiro Com Sabor de Fogão a Lenha -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/artigo/receita-de-pao-caseiro-com-sabor-de-fogao-a-lenha</loc>
+    <lastmod>2025-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- 5 Receitas Tradicionais da Roça – Pratos Deliciosos e Caseiros do Sul do Brasil -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/artigo/5-receitas-tradicionais-da-roca-pratos-deliciosos-e-caseiros-do-sul-do-brasil</loc>
+    <lastmod>2025-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Decoração Rústica: Charme e Aconchego -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/artigo/decoracao-rustica-charme-e-aconchego</loc>
+    <lastmod>2025-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Construindo uma Casa Rústica no Campo: Guia Prático Para Acertar no Estilo Rural Tradicional -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/artigo/construindo-uma-casa-rustica-no-campo-guia-pratico-para-acertar-no-estilo-rural-tradicional</loc>
+    <lastmod>2025-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Aprenda Como Fazer Uma Horta Orgânica em Casa do Zero -->
+  <url>
+    <loc>https://sotaquecaipira.com.br/artigo/aprenda-como-fazer-uma-horta-organica-em-casa-do-zero</loc>
+    <lastmod>2025-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
